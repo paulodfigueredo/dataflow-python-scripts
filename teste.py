@@ -1,0 +1,1 @@
+print({str(a) + '_dataset_1GB.csv': 1024 * 1024 * 1024 for a in range(100)})
